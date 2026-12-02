@@ -1,0 +1,36 @@
+{
+  "data": "data/histo_64.npy",
+  "out": "runs/ddpm64",
+  "resume": "runs/ddpm64/last.pt",
+  "ch": 64,
+  "ch_mult": [
+    1,
+    2,
+    2,
+    4
+  ],
+  "num_res_blocks": 2,
+  "attn_res": [
+    16
+  ],
+  "dropout": 0.1,
+  "T": 1000,
+  "schedule": "linear",
+  "steps": 60000,
+  "batch_size": 64,
+  "lr": 0.0002,
+  "warmup": 1000,
+  "grad_clip": 1.0,
+  "ema_decay": 0.9999,
+  "augment": "dihedral",
+  "amp": "auto",
+  "max_hours": null,
+  "log_every": 50,
+  "sample_every": 5000,
+  "ckpt_every": 2000,
+  "keep_every": 20000,
+  "seed": 0,
+  "img_size": 64,
+  "n_params": 17217923,
+  "n_images": 5179
+}

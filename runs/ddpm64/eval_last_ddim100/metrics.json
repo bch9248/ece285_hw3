@@ -1,0 +1,16 @@
+{
+  "ckpt": "runs/ddpm64/last.pt",
+  "step": 60000,
+  "sampler": "ddim",
+  "sampling_steps": 100,
+  "n_generated": 5179,
+  "n_real": 5179,
+  "FID": 0.015556553173525195,
+  "FID_pool3": 26.662924749489264,
+  "IS": 2.358983398199791,
+  "sampling_minutes": 17.39,
+  "IS_real": 3.0039590354547783,
+  "FID_real_half_vs_half": 0.004179714856426181,
+  "FID_pool3_real_half_vs_half": 8.944346381744026,
+  "note": "FID_real_half_vs_half uses N/2 images per side, so it is a rough floor, not exact."
+}

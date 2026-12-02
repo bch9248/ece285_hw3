@@ -1,0 +1,21 @@
+# large / generated
+*.pt
+*.npy
+*.tar.gz
+data/
+runs/**/gen/
+runs/**/individual/
+# python
+__pycache__/
+# latex build files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+# misc
+typescript
+
+report/
+logs/
